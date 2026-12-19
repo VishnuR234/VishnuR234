@@ -1,7 +1,9 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Vishnu%20R&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20|%20Java%20%26%20Full%20Stack%20Enthusiast&descAlignY=60&descSize=18" width="100%" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=9B5DE5&center=true&vCenter=true&width=600&lines=Building+Practical+Software" alt="Building Practical Software" />
+</p>
 
 <!-- Typing Tagline -->
 <a href="https://git.io/typing-svg">
